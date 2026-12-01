@@ -1,0 +1,5 @@
+rule,quarantine_or_review_rate_on_allow,alerts_per_1000_allow,recommended_tier_for_flagged_allow
+A_supervised_only,0.0,0.0,None
+B_supervised_plus_2.0pct_override,0.02,20.0,Medium (Quarantine Override)
+C_supervised_plus_0.5pct_alert,0.00511,5.11,Medium (Alert)
+D_calibrated_0.5pct_admin_review,0.00511,5.11,Medium (Admin Review - Not Confirmed Exploit)

@@ -1,0 +1,82 @@
+{
+  "results": {
+    "v1_stage1_baseline": {
+      "accuracy": 0.9989,
+      "macro_f1": 0.9486,
+      "weighted_f1": 0.9988,
+      "reset_both_recall": 0.7273,
+      "reset_both_precision": 0.8889,
+      "if_allow_fpr": 0.02003,
+      "if_alerts_per_1000_allow": 20.03,
+      "if_non_allow_proxy": 0.0826,
+      "ece_10_bins": 0.0013,
+      "single_flow_latency_ms": 2.3145,
+      "model_size_bytes": 642978
+    },
+    "v2_stage1_full_15": {
+      "accuracy": 0.9989,
+      "macro_f1": 0.9486,
+      "weighted_f1": 0.9988,
+      "reset_both_recall": 0.7273,
+      "reset_both_precision": 0.8889,
+      "if_allow_fpr": 0.00534,
+      "if_alerts_per_1000_allow": 5.34,
+      "if_non_allow_proxy": 0.0,
+      "ece_10_bins": 0.0013,
+      "single_flow_latency_ms": 2.1863,
+      "model_size_bytes": 1300673
+    },
+    "v2_stage1_no_nat_12": {
+      "accuracy": 0.9988,
+      "macro_f1": 0.9327,
+      "weighted_f1": 0.9987,
+      "reset_both_recall": 0.6364,
+      "reset_both_precision": 0.875,
+      "if_allow_fpr": 0.00534,
+      "if_alerts_per_1000_allow": 5.34,
+      "if_non_allow_proxy": 0.0,
+      "ece_10_bins": 0.00118,
+      "single_flow_latency_ms": 2.5475,
+      "model_size_bytes": 1280961
+    },
+    "v2_stage1_flow_obs_9": {
+      "accuracy": 0.9988,
+      "macro_f1": 0.925,
+      "weighted_f1": 0.9987,
+      "reset_both_recall": 0.5455,
+      "reset_both_precision": 1.0,
+      "if_allow_fpr": 0.00548,
+      "if_alerts_per_1000_allow": 5.48,
+      "if_non_allow_proxy": 0.0,
+      "ece_10_bins": 0.00158,
+      "single_flow_latency_ms": 2.0806,
+      "model_size_bytes": 1288209
+    }
+  },
+  "paired_vs_v1": {
+    "v2_stage1_full_15": {
+      "errors_a": 13,
+      "errors_b": 13,
+      "a_wrong_b_right": 0,
+      "a_right_b_wrong": 0,
+      "mcnemar_chi2_cc": 0.0,
+      "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+    },
+    "v2_stage1_no_nat_12": {
+      "errors_a": 13,
+      "errors_b": 14,
+      "a_wrong_b_right": 0,
+      "a_right_b_wrong": 1,
+      "mcnemar_chi2_cc": 0.0,
+      "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+    },
+    "v2_stage1_flow_obs_9": {
+      "errors_a": 13,
+      "errors_b": 14,
+      "a_wrong_b_right": 1,
+      "a_right_b_wrong": 2,
+      "mcnemar_chi2_cc": 0.0,
+      "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "results": {
+    "v1_stage2_baseline": {
+      "accuracy": 0.6934,
+      "macro_f1": 0.5218,
+      "weighted_f1": 0.7454,
+      "binary_attack_recall": 0.9672,
+      "binary_precision": 0.8777,
+      "normal_fpr": 0.1651,
+      "binary_pr_auc": 0.9888,
+      "binary_ece": 0.05793,
+      "brier_score": 0.06114,
+      "disagreement_rate": 0.1082,
+      "single_flow_latency_ms": 5.8504,
+      "model_size_bytes": 9522568
+    },
+    "v2_stage2_B_baseline": {
+      "accuracy": 0.7803,
+      "macro_f1": 0.5427,
+      "weighted_f1": 0.804,
+      "binary_attack_recall": 0.9579,
+      "binary_precision": 0.873,
+      "normal_fpr": 0.1707,
+      "binary_pr_auc": 0.9855,
+      "binary_ece": 0.09122,
+      "brier_score": 0.08422,
+      "disagreement_rate": 0.0,
+      "frozen_tau_star": 0.65,
+      "single_flow_latency_ms": 5.7138,
+      "model_size_bytes": 8875576
+    },
+    "v2_stage2_B_tuned": {
+      "accuracy": 0.7853,
+      "macro_f1": 0.5449,
+      "weighted_f1": 0.8077,
+      "binary_attack_recall": 0.954,
+      "binary_precision": 0.8793,
+      "normal_fpr": 0.1605,
+      "binary_pr_auc": 0.9861,
+      "binary_ece": 0.09074,
+      "brier_score": 0.08312,
+      "disagreement_rate": 0.0,
+      "frozen_tau_star": 0.7,
+      "single_flow_latency_ms": 6.6844,
+      "model_size_bytes": 17610177
+    },
+    "v2_stage2_E_tuned": {
+      "accuracy": 0.7883,
+      "macro_f1": 0.5271,
+      "weighted_f1": 0.8062,
+      "binary_attack_recall": 0.9451,
+      "binary_precision": 0.8925,
+      "normal_fpr": 0.1395,
+      "binary_pr_auc": 0.9849,
+      "binary_ece": 0.09356,
+      "brier_score": 0.08704,
+      "disagreement_rate": 0.0,
+      "frozen_tau_star": 0.75,
+      "single_flow_latency_ms": 5.4072,
+      "model_size_bytes": 13660717
+    }
+  },
+  "paired_vs_v1": {
+    "v2_stage2_B_baseline": {
+      "multiclass": {
+        "errors_a": 25242,
+        "errors_b": 18087,
+        "a_wrong_b_right": 9210,
+        "a_right_b_wrong": 2055,
+        "mcnemar_chi2_cc": 4543.2504,
+        "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+      },
+      "binary": {
+        "errors_a": 7597,
+        "errors_b": 8223,
+        "a_wrong_b_right": 993,
+        "a_right_b_wrong": 1619,
+        "mcnemar_chi2_cc": 149.5502,
+        "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+      }
+    },
+    "v2_stage2_B_tuned": {
+      "multiclass": {
+        "errors_a": 25242,
+        "errors_b": 17675,
+        "a_wrong_b_right": 9934,
+        "a_right_b_wrong": 2367,
+        "mcnemar_chi2_cc": 4653.6343,
+        "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+      },
+      "binary": {
+        "errors_a": 7597,
+        "errors_b": 8023,
+        "a_wrong_b_right": 1229,
+        "a_right_b_wrong": 1655,
+        "mcnemar_chi2_cc": 62.63,
+        "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+      }
+    },
+    "v2_stage2_E_tuned": {
+      "multiclass": {
+        "errors_a": 25242,
+        "errors_b": 17430,
+        "a_wrong_b_right": 11008,
+        "a_right_b_wrong": 3196,
+        "mcnemar_chi2_cc": 4295.3901,
+        "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+      },
+      "binary": {
+        "errors_a": 7597,
+        "errors_b": 7650,
+        "a_wrong_b_right": 1670,
+        "a_right_b_wrong": 1723,
+        "mcnemar_chi2_cc": 0.7969,
+        "note": "Test rows include duplicate/related flows; McNemar assumes independence and is reported alongside raw error counts."
+      }
+    }
+  }
+}

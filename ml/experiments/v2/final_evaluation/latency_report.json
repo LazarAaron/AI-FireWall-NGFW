@@ -1,0 +1,50 @@
+[
+  {
+    "stage": 1,
+    "candidate": "v1_stage1_baseline",
+    "single_flow_latency_ms": 2.3145,
+    "model_size_bytes": 642978
+  },
+  {
+    "stage": 1,
+    "candidate": "v2_stage1_full_15",
+    "single_flow_latency_ms": 2.1863,
+    "model_size_bytes": 1300673
+  },
+  {
+    "stage": 1,
+    "candidate": "v2_stage1_no_nat_12",
+    "single_flow_latency_ms": 2.5475,
+    "model_size_bytes": 1280961
+  },
+  {
+    "stage": 1,
+    "candidate": "v2_stage1_flow_obs_9",
+    "single_flow_latency_ms": 2.0806,
+    "model_size_bytes": 1288209
+  },
+  {
+    "stage": 2,
+    "candidate": "v1_stage2_baseline",
+    "single_flow_latency_ms": 5.8504,
+    "model_size_bytes": 9522568
+  },
+  {
+    "stage": 2,
+    "candidate": "v2_stage2_B_baseline",
+    "single_flow_latency_ms": 5.7138,
+    "model_size_bytes": 8875576
+  },
+  {
+    "stage": 2,
+    "candidate": "v2_stage2_B_tuned",
+    "single_flow_latency_ms": 6.6844,
+    "model_size_bytes": 17610177
+  },
+  {
+    "stage": 2,
+    "candidate": "v2_stage2_E_tuned",
+    "single_flow_latency_ms": 5.4072,
+    "model_size_bytes": 13660717
+  }
+]

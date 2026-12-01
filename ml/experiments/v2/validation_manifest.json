@@ -1,0 +1,101 @@
+{
+  "dataset": "UNSW-NB15 official training partition only",
+  "total_rows": 175341,
+  "unique_feature_groups": 101040,
+  "exact_duplicate_feature_rows": 74301,
+  "conflicting_label_groups_retained": 1772,
+  "splitter": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)",
+  "stratification_note": "Strict grouping by exact feature vector may cause minor fold-size/minority-count variance when duplicate minority rows share a group.",
+  "folds": [
+    {
+      "fold": 0,
+      "train_rows": 140272,
+      "val_rows": 35069,
+      "group_overlap": 0,
+      "val_class_counts": {
+        "Analysis": 400,
+        "Backdoor": 349,
+        "DoS": 2452,
+        "Exploits": 6679,
+        "Fuzzers": 3637,
+        "Generic": 8000,
+        "Normal": 11200,
+        "Reconnaissance": 2099,
+        "Shellcode": 227,
+        "Worms": 26
+      }
+    },
+    {
+      "fold": 1,
+      "train_rows": 140272,
+      "val_rows": 35069,
+      "group_overlap": 0,
+      "val_class_counts": {
+        "Analysis": 400,
+        "Backdoor": 349,
+        "DoS": 2453,
+        "Exploits": 6679,
+        "Fuzzers": 3637,
+        "Generic": 8000,
+        "Normal": 11200,
+        "Reconnaissance": 2098,
+        "Shellcode": 227,
+        "Worms": 26
+      }
+    },
+    {
+      "fold": 2,
+      "train_rows": 140272,
+      "val_rows": 35069,
+      "group_overlap": 0,
+      "val_class_counts": {
+        "Analysis": 400,
+        "Backdoor": 350,
+        "DoS": 2453,
+        "Exploits": 6679,
+        "Fuzzers": 3637,
+        "Generic": 8000,
+        "Normal": 11200,
+        "Reconnaissance": 2098,
+        "Shellcode": 226,
+        "Worms": 26
+      }
+    },
+    {
+      "fold": 3,
+      "train_rows": 140274,
+      "val_rows": 35067,
+      "group_overlap": 0,
+      "val_class_counts": {
+        "Analysis": 400,
+        "Backdoor": 349,
+        "DoS": 2453,
+        "Exploits": 6678,
+        "Fuzzers": 3637,
+        "Generic": 8000,
+        "Normal": 11200,
+        "Reconnaissance": 2098,
+        "Shellcode": 226,
+        "Worms": 26
+      }
+    },
+    {
+      "fold": 4,
+      "train_rows": 140274,
+      "val_rows": 35067,
+      "group_overlap": 0,
+      "val_class_counts": {
+        "Analysis": 400,
+        "Backdoor": 349,
+        "DoS": 2453,
+        "Exploits": 6678,
+        "Fuzzers": 3636,
+        "Generic": 8000,
+        "Normal": 11200,
+        "Reconnaissance": 2098,
+        "Shellcode": 227,
+        "Worms": 26
+      }
+    }
+  ]
+}

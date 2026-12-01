@@ -1,0 +1,5 @@
+candidate,n_features,mean_tau_star,normal_fpr,binary_attack_recall,binary_precision,multiclass_macro_f1,accuracy,binary_ece,brier_score,abstain_review_rate
+B_baseline,40,0.69,0.0394,0.9446,0.9808,0.6349,0.8143,0.0024,0.02957,0.0589
+B_tuned,40,0.71,0.0423,0.9398,0.9793,0.6377,0.8093,0.00138,0.03088,0.063
+E_baseline,31,0.71,0.0377,0.9378,0.9815,0.6031,0.8068,0.00216,0.03044,0.0657
+E_tuned,31,0.72,0.0346,0.928,0.9828,0.6092,0.802,0.00187,0.03127,0.0762

@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: ".python-version"
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+
+      - name: Install OpenMP runtime on macOS (if missing)
+        if: runner.os == 'macOS'
+        run: |
+          brew list libomp >/dev/null 2>&1 || brew install libomp
+
+      - name: Run non-interactive setup script (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          bash scripts/setup_linux.sh --non-interactive
+          .venv/bin/python -m pip install -r requirements-dev.txt
+
+      - name: Run non-interactive setup script (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          bash scripts/setup_macos.sh --non-interactive
+          .venv/bin/python -m pip install -r requirements-dev.txt
+
+      - name: Run non-interactive setup script (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          .\scripts\setup_windows.ps1 -NonInteractive
+          .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+
+      - name: Run full backend regression tests (Unix)
+        if: runner.os != 'Windows'
+        run: |
+          .venv/bin/python -m unittest discover -s tests -v
+
+      - name: Run full backend regression tests (Windows)
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: |
+          .venv\Scripts\python.exe -m unittest discover -s tests -v
+
+      - name: Run frontend tests and production build
+        working-directory: frontend
+        run: |
+          node --test tests/api.test.mjs tests/liveMonitor.test.mjs tests/manualAndAudit.test.mjs tests/modelAnalytics.test.mjs tests/sharedSync.test.mjs tests/resetAndSync.test.mjs
+          npm run build
+
+      - name: Run launcher smoke test (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          bash scripts/run_linux.sh --no-browser --smoke-test
+
+      - name: Run launcher smoke test (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          bash scripts/run_macos.sh --no-browser --smoke-test
+
+      - name: Run launcher smoke test (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          .\scripts\run_windows.ps1 -NoBrowser -SmokeTest

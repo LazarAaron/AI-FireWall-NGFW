@@ -1,0 +1,5 @@
+config,n_features,removed_features,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,reset_both_recall_mean,reset_both_precision,ece_10_bins,latency_ms_per_row,train_time_sec
+A_full_15,15,None,0.9987,0.0004,0.932,0.0336,0.6806,0.8056,0.00102,0.0018,2.01
+B_no_nat_12,12,"nat_source_port, nat_destination_port, NAT_Mismatch",0.9987,0.0005,0.9333,0.0455,0.6806,0.8056,0.00106,0.0018,1.89
+C_pre_decision_2,2,"bytes_sent, pkts_sent, elapsed_time_sec, bytes, packets, Bytes_Per_Packet, Packets_Per_Sec, nat_source_port, nat_destination_port, NAT_Mismatch, bytes_received, pkts_received, Byte_Ratio",0.9597,0.0028,0.8189,0.0171,0.6028,0.3421,0.00432,0.0015,1.57
+D_flow_observation_9,9,"nat_source_port, nat_destination_port, NAT_Mismatch, bytes_received, pkts_received, Byte_Ratio",0.9986,0.0005,0.9262,0.0373,0.6583,0.7778,0.001,0.0016,1.78

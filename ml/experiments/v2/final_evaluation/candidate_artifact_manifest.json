@@ -1,0 +1,59 @@
+{
+  "v2_stage1_full_15": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage1_full_15.joblib",
+    "size_bytes": 1300673,
+    "sha256": "64372c4e1112799b0143fbc38d45dc75fcc7ca12e3ae0091f939ee177bc25657",
+    "n_features": 15
+  },
+  "v2_stage1_no_nat_12": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage1_no_nat_12.joblib",
+    "size_bytes": 1280961,
+    "sha256": "c5e117bf21e5203ed788674088e1c4955ad7c8705870c9ef6ea3b28f048240e1",
+    "n_features": 12
+  },
+  "v2_stage1_flow_obs_9": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage1_flow_obs_9.joblib",
+    "size_bytes": 1288209,
+    "sha256": "9bd940c59e553c435afeb2ed730d4cbc5cf6d3d830765a10062bcf237e15edc5",
+    "n_features": 9
+  },
+  "v2_stage2_B_baseline": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage2_B_baseline.joblib",
+    "size_bytes": 8875576,
+    "sha256": "6ecf654729db9df2baf2875e635c0e4021b4c97978ec142bc79ab15150c5738c",
+    "n_features": 40,
+    "frozen_tau_star": 0.65
+  },
+  "v2_stage2_B_tuned": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage2_B_tuned.joblib",
+    "size_bytes": 17610177,
+    "sha256": "ef3571341ce73da092b5daa02e68b5427f6dd65a21ab12d044f6925294b60809",
+    "n_features": 40,
+    "frozen_tau_star": 0.7
+  },
+  "v2_stage2_E_tuned": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage2_E_tuned.joblib",
+    "size_bytes": 13660717,
+    "sha256": "f5ed0d2bc61af5bc51883fbcca8d1571b8685fe55f514a4af09461bead220d18",
+    "n_features": 31,
+    "frozen_tau_star": 0.75
+  },
+  "v2_stage1_full_15_portable": {
+    "path": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage1_full_15_portable",
+    "format": "xgboost_json_portable_v1",
+    "files": {
+      "xgb_classifier.json": {
+        "size_bytes": 768730,
+        "sha256": "27547673ef11c27b90e89bfedc1cf4a3aef6a18b6c17887dac667292d199b458"
+      },
+      "iforest.joblib": {
+        "size_bytes": 658105,
+        "sha256": "3d857fa8d3abe95ba168c4157ee4296dfa8f5746eef0d119dae093a13800a0a1"
+      },
+      "metadata.json": {
+        "size_bytes": 918,
+        "sha256": "3f72657b885c801e81442d8b9101e3db457e4ec3af2a60992b7ea2926c509669"
+      }
+    }
+  }
+}

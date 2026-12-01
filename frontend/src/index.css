@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --aurora-sidebar: #1c2949;
+  --aurora-sidebar-hover: #25365f;
+  --aurora-sidebar-active: #2e4375;
+  --aurora-canvas: #f3f6ff;
+  --aurora-periwinkle: #e8edff;
+  --aurora-ice: #c9e5f6;
+  --aurora-surface: #ffffff;
+  --aurora-border: #dbe3f4;
+  --aurora-primary: #2563eb;
+  --aurora-primary-hover: #1d4ed8;
+  --aurora-teal: #0d9488;
+  --aurora-coral: #e05a54;
+  --aurora-coral-soft: #fdeceb;
+  --aurora-amber: #b45309;
+  --aurora-amber-soft: #fef3c7;
+  --aurora-text: #18243b;
+  --aurora-text-muted: #4c5d7a;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+      sans-serif;
+    color: var(--aurora-text);
+    background-color: var(--aurora-canvas);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--aurora-canvas);
+    color: var(--aurora-text);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--aurora-primary);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.aurora-hero-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #e8edff 60%, #c9e5f6 100%);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--aurora-sidebar);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

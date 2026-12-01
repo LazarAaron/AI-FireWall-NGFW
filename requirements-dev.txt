@@ -1,0 +1,5 @@
+-r requirements.txt
+httpx==0.29.0
+imbalanced-learn==0.14.2
+matplotlib
+seaborn

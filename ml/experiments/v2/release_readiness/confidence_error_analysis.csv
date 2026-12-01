@@ -1,0 +1,6 @@
+segment,count,mean_score,median_score,p90_score,high_conf_ge_0.90_count
+Stage2_Multiclass_Correct,64657,0.8881,0.9994,1.0,48026
+Stage2_Multiclass_Incorrect,17675,0.6081,0.5489,0.979,4183
+Stage2_Binary_Correct,74309,0.9329,1.0,1.0,61842
+Stage2_Binary_FalsePositive_Normal,5939,0.825,0.8123,0.9157,1193
+Stage2_Binary_FalseNegative_Attack,2084,0.4754,0.4022,0.6967,16

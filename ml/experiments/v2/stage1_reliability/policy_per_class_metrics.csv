@@ -1,0 +1,17 @@
+config,class_name,precision,recall,f1,support
+A_full_15,allow,0.9999,0.9998,0.9999,29951
+A_full_15,deny,0.9969,0.9936,0.9953,6434
+A_full_15,drop,0.9966,1.0,0.9983,9308
+A_full_15,reset-both,0.8056,0.6744,0.7342,43
+B_no_nat_12,allow,0.9999,0.9998,0.9999,29951
+B_no_nat_12,deny,0.997,0.9936,0.9953,6434
+B_no_nat_12,drop,0.9966,1.0,0.9983,9308
+B_no_nat_12,reset-both,0.8056,0.6744,0.7342,43
+C_pre_decision_2,allow,0.9934,0.9465,0.9694,29951
+C_pre_decision_2,deny,0.7981,0.965,0.8736,6434
+C_pre_decision_2,drop,0.9964,1.0,0.9982,9308
+C_pre_decision_2,reset-both,0.3421,0.6047,0.437,43
+D_flow_observation_9,allow,0.9999,0.9998,0.9998,29951
+D_flow_observation_9,deny,0.9966,0.9932,0.9949,6434
+D_flow_observation_9,drop,0.9965,1.0,0.9982,9308
+D_flow_observation_9,reset-both,0.7778,0.6512,0.7089,43

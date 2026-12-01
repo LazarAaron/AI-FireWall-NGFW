@@ -1,0 +1,97 @@
+{
+  "A_full_42": {
+    "n_features": 42,
+    "unique_groups": 101040,
+    "conflicting_groups": 1772,
+    "rows_in_conflicting_groups": 30528,
+    "share_of_dataset": 0.1741,
+    "affected_attack_families": {
+      "Exploits": 13299,
+      "DoS": 9746,
+      "Fuzzers": 2078,
+      "Reconnaissance": 1889,
+      "Analysis": 1441,
+      "Backdoor": 1340,
+      "Normal": 396,
+      "Generic": 319,
+      "Worms": 13,
+      "Shellcode": 7
+    }
+  },
+  "B_no_tcp_seq_40": {
+    "n_features": 40,
+    "unique_groups": 101040,
+    "conflicting_groups": 1772,
+    "rows_in_conflicting_groups": 30528,
+    "share_of_dataset": 0.1741,
+    "affected_attack_families": {
+      "Exploits": 13299,
+      "DoS": 9746,
+      "Fuzzers": 2078,
+      "Reconnaissance": 1889,
+      "Analysis": 1441,
+      "Backdoor": 1340,
+      "Normal": 396,
+      "Generic": 319,
+      "Worms": 13,
+      "Shellcode": 7
+    }
+  },
+  "C_no_ttl_39": {
+    "n_features": 39,
+    "unique_groups": 101038,
+    "conflicting_groups": 1773,
+    "rows_in_conflicting_groups": 30531,
+    "share_of_dataset": 0.1741,
+    "affected_attack_families": {
+      "Exploits": 13301,
+      "DoS": 9746,
+      "Fuzzers": 2078,
+      "Reconnaissance": 1889,
+      "Analysis": 1441,
+      "Backdoor": 1340,
+      "Normal": 396,
+      "Generic": 320,
+      "Worms": 13,
+      "Shellcode": 7
+    }
+  },
+  "D_no_seq_no_ttl_37": {
+    "n_features": 37,
+    "unique_groups": 101038,
+    "conflicting_groups": 1773,
+    "rows_in_conflicting_groups": 30531,
+    "share_of_dataset": 0.1741,
+    "affected_attack_families": {
+      "Exploits": 13301,
+      "DoS": 9746,
+      "Fuzzers": 2078,
+      "Reconnaissance": 1889,
+      "Analysis": 1441,
+      "Backdoor": 1340,
+      "Normal": 396,
+      "Generic": 320,
+      "Worms": 13,
+      "Shellcode": 7
+    }
+  },
+  "E_realistic_flow_31": {
+    "n_features": 31,
+    "unique_groups": 101008,
+    "conflicting_groups": 1784,
+    "rows_in_conflicting_groups": 31029,
+    "share_of_dataset": 0.177,
+    "affected_attack_families": {
+      "Exploits": 13302,
+      "DoS": 9754,
+      "Reconnaissance": 2358,
+      "Fuzzers": 2078,
+      "Analysis": 1441,
+      "Backdoor": 1340,
+      "Normal": 396,
+      "Generic": 330,
+      "Shellcode": 17,
+      "Worms": 13
+    }
+  }
+}

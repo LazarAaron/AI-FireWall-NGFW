@@ -1,0 +1,21 @@
+{
+  "v1_stage2_baseline": {
+    "binary_ece": 0.05793,
+    "brier_score": 0.06114
+  },
+  "v2_stage2_B_baseline": {
+    "binary_ece": 0.09122,
+    "brier_score": 0.08422,
+    "frozen_tau_star": 0.65
+  },
+  "v2_stage2_B_tuned": {
+    "binary_ece": 0.09074,
+    "brier_score": 0.08312,
+    "frozen_tau_star": 0.7
+  },
+  "v2_stage2_E_tuned": {
+    "binary_ece": 0.09356,
+    "brier_score": 0.08704,
+    "frozen_tau_star": 0.75
+  }
+}

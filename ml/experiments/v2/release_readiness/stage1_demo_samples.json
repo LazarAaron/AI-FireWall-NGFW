@@ -1,0 +1,122 @@
+[
+  {
+    "sample_id": "s1_allow_normal",
+    "stage": 1,
+    "scenario_description": "Correctly classified allow flow",
+    "benchmark_note": "Selected from evaluated UCI holdout benchmark; not a new validation set.",
+    "ground_truth": "allow",
+    "features": {
+      "source_port": 57346,
+      "destination_port": 53,
+      "nat_source_port": 18432,
+      "nat_destination_port": 53,
+      "bytes": 210,
+      "bytes_sent": 110,
+      "bytes_received": 100,
+      "packets": 2,
+      "pkts_sent": 1,
+      "pkts_received": 1,
+      "elapsed_time_sec": 29
+    }
+  },
+  {
+    "sample_id": "s1_deny_blocked",
+    "stage": 1,
+    "scenario_description": "Correctly classified deny flow",
+    "benchmark_note": "Selected from evaluated UCI holdout benchmark; not a new validation set.",
+    "ground_truth": "deny",
+    "features": {
+      "source_port": 1987,
+      "destination_port": 26467,
+      "nat_source_port": 0,
+      "nat_destination_port": 0,
+      "bytes": 62,
+      "bytes_sent": 62,
+      "bytes_received": 0,
+      "packets": 1,
+      "pkts_sent": 1,
+      "pkts_received": 0,
+      "elapsed_time_sec": 0
+    }
+  },
+  {
+    "sample_id": "s1_drop_blocked",
+    "stage": 1,
+    "scenario_description": "Correctly classified drop probe",
+    "benchmark_note": "Selected from evaluated UCI holdout benchmark; not a new validation set.",
+    "ground_truth": "drop",
+    "features": {
+      "source_port": 54564,
+      "destination_port": 445,
+      "nat_source_port": 0,
+      "nat_destination_port": 0,
+      "bytes": 70,
+      "bytes_sent": 70,
+      "bytes_received": 0,
+      "packets": 1,
+      "pkts_sent": 1,
+      "pkts_received": 0,
+      "elapsed_time_sec": 0
+    }
+  },
+  {
+    "sample_id": "s1_reset_both_correct",
+    "stage": 1,
+    "scenario_description": "Correctly classified rare reset-both session",
+    "benchmark_note": "Selected from evaluated UCI holdout benchmark; not a new validation set.",
+    "ground_truth": "reset-both",
+    "features": {
+      "source_port": 8116,
+      "destination_port": 25773,
+      "nat_source_port": 0,
+      "nat_destination_port": 0,
+      "bytes": 157,
+      "bytes_sent": 157,
+      "bytes_received": 0,
+      "packets": 1,
+      "pkts_sent": 1,
+      "pkts_received": 0,
+      "elapsed_time_sec": 0
+    }
+  },
+  {
+    "sample_id": "s1_allow_anomaly_review",
+    "stage": 1,
+    "scenario_description": "Allowed flow flagged by 0.5% IsolationForest for admin review",
+    "benchmark_note": "Selected from evaluated UCI holdout benchmark; not a new validation set.",
+    "ground_truth": "allow",
+    "features": {
+      "source_port": 51996,
+      "destination_port": 80,
+      "nat_source_port": 49659,
+      "nat_destination_port": 80,
+      "bytes": 6518746,
+      "bytes_sent": 206365,
+      "bytes_received": 6312381,
+      "packets": 6886,
+      "pkts_sent": 2687,
+      "pkts_received": 4199,
+      "elapsed_time_sec": 22
+    }
+  },
+  {
+    "sample_id": "s1_misclassified_error",
+    "stage": 1,
+    "scenario_description": "Incorrectly classified benchmark example (reset-both -> deny)",
+    "benchmark_note": "Selected from evaluated UCI holdout benchmark; not a new validation set.",
+    "ground_truth": "deny",
+    "features": {
+      "source_port": 56613,
+      "destination_port": 445,
+      "nat_source_port": 0,
+      "nat_destination_port": 0,
+      "bytes": 70,
+      "bytes_sent": 70,
+      "bytes_received": 0,
+      "packets": 1,
+      "pkts_sent": 1,
+      "pkts_received": 0,
+      "elapsed_time_sec": 0
+    }
+  }
+]

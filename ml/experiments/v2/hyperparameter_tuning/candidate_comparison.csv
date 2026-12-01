@@ -1,0 +1,5 @@
+candidate,n_features,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,weighted_f1,normal_fpr_mean,latency_ms_per_row,model_size_bytes,total_train_sec
+B_baseline,40,0.8183,0.0012,0.6466,0.0021,0.8272,0.1083,0.041,8875437,133.02
+B_tuned,40,0.8154,0.001,0.6552,0.0043,0.8247,0.1197,0.0632,17191339,196.59
+E_baseline,31,0.8135,0.0017,0.6208,0.0084,0.8226,0.1112,0.0396,8860346,129.39
+E_tuned,31,0.8124,0.0015,0.6331,0.0104,0.8214,0.1175,0.0425,13413997,135.03

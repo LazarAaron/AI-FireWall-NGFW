@@ -1,0 +1,35 @@
+{
+  "B_tuned": {
+    "num_leaves": 63,
+    "max_depth": -1,
+    "min_child_samples": 50,
+    "learning_rate": 0.03,
+    "n_estimators": 300,
+    "colsample_bytree": 0.7,
+    "reg_alpha": 2.0,
+    "reg_lambda": 3.0,
+    "alpha": 0.5
+  },
+  "E_tuned": {
+    "num_leaves": 63,
+    "max_depth": -1,
+    "min_child_samples": 100,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 5.0,
+    "alpha": 0.5
+  },
+  "baseline": {
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "learning_rate": 0.08,
+    "n_estimators": 250,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "alpha": 0.5
+  }
+}

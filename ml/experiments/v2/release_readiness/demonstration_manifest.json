@@ -1,0 +1,35 @@
+{
+  "purpose": "Reproducible benchmark demonstration fixtures (no fabricated predictions or modified features)",
+  "stage1_samples_count": 6,
+  "stage2_samples_count": 12,
+  "stage1_sample_ids": [
+    "s1_allow_normal",
+    "s1_deny_blocked",
+    "s1_drop_blocked",
+    "s1_reset_both_correct",
+    "s1_allow_anomaly_review",
+    "s1_misclassified_error"
+  ],
+  "stage2_sample_ids": [
+    "s2_normal_correct",
+    "s2_dos_correct",
+    "s2_exploits_correct",
+    "s2_generic_correct",
+    "s2_recon_correct",
+    "s2_wrong_family",
+    "s2_false_positive_normal",
+    "s2_false_negative_attack",
+    "s2_uncertain_review",
+    "s2_rare_worms",
+    "s2_rare_analysis",
+    "s2_rare_backdoor"
+  ],
+  "checksum_verification": {
+    "v2_stage1_full_15": true,
+    "v2_stage2_B_tuned": true
+  },
+  "notes": [
+    "Ground-truth labels are stored separately from 'features' and must never be sent to model inference.",
+    "Sample IDs are opaque; no local dataset file paths are exposed."
+  ]
+}

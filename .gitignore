@@ -1,0 +1,36 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node & Frontend build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Logs, temporary files & local secrets
+*.log
+logs/
+.env
+.env.*
+!frontend/.env.example
+*.local
+*.key
+*.pem
+*.tmp
+*.bak
+*.orig
+*.zip
+*.tar.gz
+*.7z
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

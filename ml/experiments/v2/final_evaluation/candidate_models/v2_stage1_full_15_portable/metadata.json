@@ -1,0 +1,39 @@
+{
+  "format": "xgboost_json_portable_v1",
+  "source_artifact": "ml/experiments/v2/final_evaluation/candidate_models/v2_stage1_full_15.joblib",
+  "source_sha256": "64372c4e1112799b0143fbc38d45dc75fcc7ca12e3ae0091f939ee177bc25657",
+  "feature_names": [
+    "source_port",
+    "destination_port",
+    "bytes_sent",
+    "pkts_sent",
+    "elapsed_time_sec",
+    "bytes",
+    "packets",
+    "Bytes_Per_Packet",
+    "Packets_Per_Sec",
+    "nat_source_port",
+    "nat_destination_port",
+    "NAT_Mismatch",
+    "bytes_received",
+    "pkts_received",
+    "Byte_Ratio"
+  ],
+  "class_names": [
+    "allow",
+    "deny",
+    "drop",
+    "reset-both"
+  ],
+  "if_thresholds": {
+    "0.005": -0.7157008202371432,
+    "0.02": -0.5852833254258912
+  },
+  "recommended_if_tail": 0.005,
+  "n_classes": 4,
+  "versions": {
+    "xgboost": "3.4.1",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

@@ -1,0 +1,6 @@
+config,n_features,mean_tau_star,normal_fpr,binary_attack_recall,binary_precision,multiclass_macro_f1,accuracy,analysis_precision,analysis_recall,backdoor_precision,backdoor_recall,binary_ece,latency_ms_per_row
+A_full_42,42,0.69,0.0414,0.9459,0.9799,0.633,0.8138,0.5561,0.1165,0.1885,0.1901,0.00295,0.0399
+B_no_tcp_seq_40,40,0.69,0.0394,0.9446,0.9808,0.6349,0.8143,0.4799,0.1255,0.2036,0.1838,0.0024,0.0421
+C_no_ttl_39,39,0.69,0.0428,0.9461,0.9792,0.6196,0.8123,0.5132,0.1265,0.1806,0.1821,0.00227,0.042
+D_no_seq_no_ttl_37,37,0.7,0.0432,0.9474,0.979,0.627,0.813,0.459,0.1315,0.1896,0.1798,0.00228,0.0425
+E_realistic_flow_31,31,0.71,0.0377,0.9378,0.9815,0.6031,0.8068,0.4057,0.1075,0.1856,0.1712,0.00216,0.0403
